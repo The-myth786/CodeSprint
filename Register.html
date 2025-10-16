@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hackathon Team Registration</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assests/ALOY LOGO.png" alt="Logo">
+  </header>
+
+  <main>
+    <h2>Team Details</h2>
+    <p>Please enter all the details carefully.</p>
+
+    <div class="team-info">
+      <label>TEAM NAME</label>
+      <input type="text" id="teamName" required>
+
+      <label>TEAM SIZE</label>
+      <select id="teamSize" required>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+      </select>
+    </div>
+
+    <div id="membersContainer">
+      <!-- Dynamic team member forms will appear here -->
+    </div>
+
+    <button type="submit">Submit</button>
+
+    <footer>
+      Designed and Developed by Murtaza Mithaiwala
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
